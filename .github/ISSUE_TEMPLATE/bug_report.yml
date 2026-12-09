@@ -1,0 +1,43 @@
+name: Bug Report
+description: Report a reproducible bug in str8 or its components
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Thank you for reporting a bug. If this is a security vulnerability, please do not submit a public issue; follow SECURITY.md instead.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Dashboard (Next.js WUI)
+        - Control Plane (fleet-monitor)
+        - Endpoint Agent (soar-agent)
+        - Indexer (soar-indexer-rs)
+        - Orchestrator (str8-flow / n8n)
+        - Deployment / Docs
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Clear summary of what happened vs what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Rust/Node/Python version, or commit SHA (redact any secrets/tokens).

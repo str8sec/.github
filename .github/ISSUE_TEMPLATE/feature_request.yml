@@ -1,0 +1,17 @@
+name: Feature Request
+description: Propose an improvement or new capability for str8
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Problem & Proposed Solution
+      description: Describe the operational need and how this feature addresses it.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Any workarounds or alternative designs you considered.
