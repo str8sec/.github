@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/str8sec/.github/main/assets/str8-brand.jpeg" alt="str8 - Security Threat Response" width="680" />
 
-# str8 — Security Threat Response
+# str8 (Security Threat Response)
 
 **Autonomous AI-Driven Security Orchestration, Automation, and Response (SOAR) built on Native Rust Core and Human-in-the-Loop Governance**
 
@@ -12,8 +12,8 @@
 
 ### Core Repositories
 
-- **[str8](https://github.com/str8sec/str8)** — Flagship platform covering the Next.js 16.5 SOC Dashboard (`WUI`), Python Control Plane (`fleet-monitor`), Rust Endpoint Agent (`soar-agent`), SQLite WAL/FTS5 OpenSearch-compatible Indexer (`soar-indexer-rs`), and MCP Server for external AI agents.
-- **[str8-flow](https://github.com/str8sec/str8-flow)** — Native Rust SOAR workflow orchestration engine (Axum + Tokio + SQLite WAL + React Flow editor), replacing legacy Node.js orchestration with ~5.5 MiB idle memory footprint.
+- **[str8](https://github.com/str8sec/str8)**: Flagship platform covering the Next.js 16.5 SOC Dashboard (`WUI`), Python Control Plane (`fleet-monitor`), Rust Endpoint Agent (`soar-agent`), SQLite WAL/FTS5 OpenSearch-compatible Indexer (`soar-indexer-rs`), and MCP Server for external AI agents.
+- **[str8-flow](https://github.com/str8sec/str8-flow)**: Native Rust SOAR workflow orchestration engine (Axum + Tokio + SQLite WAL + React Flow editor), replacing legacy Node.js orchestration with ~5.5 MiB idle memory footprint.
 
 ### Key Capabilities
 
